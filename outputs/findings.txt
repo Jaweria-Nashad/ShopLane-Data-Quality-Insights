@@ -1,0 +1,4 @@
+1. Multan has the highest mean order value at PKR 8,197 (n=315 orders with a calculable order value).
+2. Orders delivered in 6 or more days have an average rating of 2.71, compared with 4.29 for deliveries taking 1–2 days. This is an association, not proof of causation.
+3. Electronics contributes the largest share of recorded order revenue at 41.8% of revenue with a calculable order value.
+4. 2026-03 has the highest number of orders (1,360). A single peak month does not by itself establish a long-term trend.
