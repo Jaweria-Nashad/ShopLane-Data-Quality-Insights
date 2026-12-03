@@ -61,8 +61,24 @@ plt.close()
 
 # Evidence-based findings
 top_city = city.iloc[0]
-slow = df[df["delivery_days"] >= 6]["rating"].mean()
-fast = df[df["delivery_days"].between(1, 2)]["rating"].mean()
+
+slow_data = df[df["delivery_days"] >= 6]
+fast_data = df[df["delivery_days"].between(1, 2)]
+
+print("Electronics order count:",
+      df[df["category"] == "Electronics"].shape[0])
+
+slow = slow_data["rating"].mean()
+fast = fast_data["rating"].mean()
+
+slow_count = slow_data["rating"].count()
+fast_count = fast_data["rating"].count()
+
+print("Slow delivery average rating:", slow)
+print("Slow delivery order count:", slow_count)
+
+print("Fast delivery average rating:", fast)
+print("Fast delivery order count:", fast_count)
 cat_share = (category / category.sum() * 100).sort_values(ascending=False)
 top_cat = cat_share.index[0]
 top_month = monthly.idxmax()
